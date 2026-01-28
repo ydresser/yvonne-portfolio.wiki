@@ -14,7 +14,6 @@ _**White Papers**_
 
 ●	[Citrix HDX Technologies for Optimizing Application and Desktop Delivery](https://drive.google.com/file/d/1lrsdOcfhYvFlzzKgaXJ4eIP0TvyqUEm-/view)  - 2013
 
-
 _**Data Sheets**_
 
 ●	[Trellix Email & Collaboration Security for Office 365](https://drive.google.com/file/d/1OYxJRp_fbJDjB0KGu7Ud8Ik6y7W6_cIb/view?usp=sharing) - 2024
@@ -22,10 +21,10 @@ _**Data Sheets**_
 ●	[Symantec Endpoint Threat Defense for Active Directory](https://drive.google.com/file/d/15bqpIkAQTerMrityI-Rd9HjBPj65Ak6G/view?usp=sharing) - 2019
 
 
-_**Blogs**_
+_**Publication Articles & Blogs**_
 
 ●	[Trellix Email Security Introduces Data Loss Prevention Capabilities](https://www.trellix.com/en-hk/blogs/xdr/trellix-email-security-service-introduces-data-loss-prevention-capabilities/) – 2024
-
+*  Citrix: Manufacturing Automation (formerly CAD Magazine) [Technology Strategy Helps Centralize 3D Apps & Data] (https://www.automationmag.com/4330-technology-strategy-helps-centralize-3d-apps-and-data/) - 2014
 
 _**Presentations**_
 
