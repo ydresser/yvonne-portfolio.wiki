@@ -25,7 +25,7 @@ _**Publication Articles & Blogs**_
 
 ●	[Trellix Email Security Introduces Data Loss Prevention Capabilities](https://www.trellix.com/en-hk/blogs/xdr/trellix-email-security-service-introduces-data-loss-prevention-capabilities/) – 2024
 
-* Citrix: Manufacturing Automation [Technology Strategy Helps Centralize 3D Apps & Data](https://www.automationmag.com/4330-technology-strategy-helps-centralize-3d-apps-and-data/) - 2014
+* Citrix: Manufacturing Automationpublication: [Technology Strategy Helps Centralize 3D Apps & Data](https://www.automationmag.com/4330-technology-strategy-helps-centralize-3d-apps-and-data/) - 2014
 
 _**Presentations**_
 
