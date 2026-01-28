@@ -43,4 +43,5 @@ _**Public Speaking**_
 * AWS: [Cost Optimization for the Reinvented Workplace](https://amer.resources.awscloud.com/aws-end-user-computing-innovation-day-2022/end-user-computing-innovation-day-cost-optimization-for-the-reinvented-workplace) - 2022
 
 **Case Studies**
+* AWS: [Amazon Virtual Apps & Desktops case study slides]
 * Citrix: [HDX 3D Pro Case Studies](https://drive.google.com/file/d/1kg47VyVXs75aWUOLJEkNaIsfGAbhUD5Q/view?usp=drive_link) - 2014
